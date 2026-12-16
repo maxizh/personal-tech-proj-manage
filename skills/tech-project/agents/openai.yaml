@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人技术项目协作"
+  short_description: "按个人规范整理项目讲解和八章汇报，复核双语图文、网站验收与离线归档"
+  default_prompt: "用 $tech-project 把这份项目讲解整理成面向技术领导的八章汇报，保留原稿并标明待核实的内容。"
